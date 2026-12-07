@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-pwa-favicon"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "PWA favicon set for Laravel for Rust: /manifest.json web app manifest with density icons, theme-color and Apple web app head tags on top of laravel-rust-favicon"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon"
+keywords = ["laravel", "pwa", "manifest", "favicon", "vite"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust-favicon = { git = "https://github.com/jeffersongoncalves/laravel-rust-favicon" }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
