@@ -2,6 +2,10 @@
 
 # Laravel Rust PWA Favicon
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-pwa-favicon?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-pwa-favicon/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-pwa-favicon?style=flat-square)](LICENSE.md)
+
 PWA favicon set for [Laravel for Rust](https://laravel.com/rust), on top of [laravel-rust-favicon](https://github.com/jeffersongoncalves/laravel-rust-favicon): a `/manifest.json` web app manifest whose icons come from the Vite build, plus the manifest link, `theme-color` and Apple web app `<head>` tags.
 
 Rust port of [jeffersongoncalves/laravel-pwa-favicon](https://github.com/jeffersongoncalves/laravel-pwa-favicon). The Blade partial becomes `PwaFavicon::head()` (which includes the favicon tags); manifest fields come from `PWA_*` env vars and `PwaFaviconConfig`.
