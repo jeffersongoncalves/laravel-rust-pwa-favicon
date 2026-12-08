@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-pwa-favicon](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-pwa-favicon = "0.1"
+jeffersongoncalves-laravel-rust-pwa-favicon = "0.1"
 ```
 
 ```rust
