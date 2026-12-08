@@ -10,7 +10,7 @@ keywords = ["laravel", "pwa", "manifest", "favicon", "vite"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
-laravel-rust-favicon = { git = "https://github.com/jeffersongoncalves/laravel-rust-favicon" }
+laravel-rust-favicon = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-favicon" }
 serde_json = "1"
 
 [dev-dependencies]
