@@ -56,8 +56,7 @@ fn renders_the_head() {
 }
 
 fn app(env: &[(&str, &str)]) -> Application {
-    let mut vars = Env::default();
-    vars.set(
+    let vars = Env::from_iter::<Vec<(String, String)>>(
         env.iter()
             .map(|(k, v)| ((*k).to_owned(), (*v).to_owned()))
             .collect(),
